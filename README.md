@@ -1,2 +1,2 @@
-# UDSM_CS234-
-Assigments In JAVA
+# MINI-PROJECTS
+Learning of Java language
